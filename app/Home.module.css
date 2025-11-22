@@ -1,0 +1,137 @@
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px;
+  color: #fff7ff;
+  font-family: "Inter", system-ui, sans-serif;
+  animation: fadeIn 0.5s ease;
+}
+
+/* ===== HEADER ===== */
+.header {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  background: linear-gradient(90deg, #d9a7ff, #f7d1ff);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 18px rgba(200, 140, 255, 0.4);
+}
+
+.subtitle {
+  color: #e8d8ff;
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+/* ===== STORY (LORE) ===== */
+.story {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  animation: fadeUp 0.4s ease;
+}
+
+.story h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #f4d0ff;
+  font-weight: 600;
+}
+
+.story p {
+  font-size: 15px;
+  color: #f1e1ff;
+  line-height: 1.5;
+}
+
+/* ===== GRID DE CARDS ===== */
+.grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 26px;
+}
+
+/* ===== LOGS ===== */
+.logs {
+  margin-top: 28px;
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.32);
+  animation: fadeUp 0.5s ease;
+}
+
+.logsTitle {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #ffe5ff;
+  text-shadow: 0 0 14px rgba(255, 200, 255, 0.4);
+}
+
+.logList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.logEmpty {
+  color: #c8b0ff;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.logItem {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.35s ease;
+}
+
+.logTime {
+  min-width: 65px;
+  color: #ffeaff;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 6px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.logText {
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* ===== ANIMAÇÕES ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

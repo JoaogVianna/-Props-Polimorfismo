@@ -1,0 +1,32 @@
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #2a0b45,
+    #3a1f5d,
+    #4a2b78,
+    #1e0f30
+  );
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  color: white;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
